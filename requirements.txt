@@ -1,2 +1,7 @@
 # Data Pre-processing
 kagglehub
+pandas
+ipykernel
+matplotlib
+seaborn
+scikit-learn
