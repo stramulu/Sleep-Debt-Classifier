@@ -1,0 +1,2 @@
+Creating a Sleep Debt Classifier which can recognize the severity of one's sleep debt off of easy to report features. 
+This project features a frontend with an AI chatbot, and also adds in user resposnes to update the ML model.
