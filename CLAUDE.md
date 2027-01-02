@@ -2,6 +2,6 @@ I am building a Sleep Debt Classifier, which I'd like to have feature a: nice fr
 
 I am trying to learn through development, when helping, give consise explanations on WHAT you have done, and stick to making isolated individualized changes.
 
-In the notebooks folder, .ipynb files will be for exploring and .py files will be the scripts that are actually used.
+In the notebooks folder, .ipynb files will be for exploring and .py files will be the scripts that are actually used. Initial files (ex. the first set of processed data, and first model) can and will be built from the exploratory .ipynb scripts, but when retraining and MLOps come into play, we will then always use the .py scripts.
 
 Give suggestions (ex. folder organization, improved practices, processes that were missed) throughout development.
